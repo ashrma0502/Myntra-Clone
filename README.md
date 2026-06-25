@@ -4,7 +4,7 @@ A pixel-perfect front-end clone of the popular Indian fashion e-commerce platfor
 
 ## 🌐 Live Demo
 
-> **Deployed on Vercel:** [my-myntra-clone.vercel.app](https://my-myntra-clone.vercel.app)
+> **Deployed on Vercel:** [myntracl.vercel.app](https://myntracl.vercel.app)
 
 ---
 
